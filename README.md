@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **787 repositories total**
 - **100** named `awesome`
 - **687** named `awesome-list`
-- Last updated: **2026-11-28**
+- Last updated: **2026-11-29**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,10 +15,10 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 544,387 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,005 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 544,707 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,007 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,555 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,306 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,309 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,742 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,713 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,752 |
@@ -33,7 +33,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [better-auth/awesome](https://github.com/better-auth/awesome) | better-auth | 400 |
 | [TommyZihao/Awesome](https://github.com/TommyZihao/Awesome) | TommyZihao | 374 |
 | [icopy-site/awesome](https://github.com/icopy-site/awesome) | icopy-site | 353 |
-| [component-driven/awesome-list](https://github.com/component-driven/awesome-list) | component-driven | 338 |
+| [component-driven/awesome-list](https://github.com/component-driven/awesome-list) | component-driven | 337 |
 | [mdx-js/awesome](https://github.com/mdx-js/awesome) | mdx-js | 337 |
 | [Level/awesome](https://github.com/Level/awesome) | Level | 315 |
 | [ziyi2/awesome](https://github.com/ziyi2/awesome) | ziyi2 | 288 |
@@ -129,7 +129,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [xingshaocheng/awesome-list](https://github.com/xingshaocheng/awesome-list) | xingshaocheng | 12 |
 | [JingwenTian/awesome-list](https://github.com/JingwenTian/awesome-list) | JingwenTian | 9 |
 | [loveshell/awesome-list](https://github.com/loveshell/awesome-list) | loveshell | 9 |
-| [00xZEROx00/awesome-list](https://github.com/00xZEROx00/awesome-list) | 00xZEROx00 | 6 |
+| [00xZEROx00/awesome-list](https://github.com/00xZEROx00/awesome-list) | 00xZEROx00 | 7 |
 | [chenglijunnanduo/awesome-list](https://github.com/chenglijunnanduo/awesome-list) | chenglijunnanduo | 6 |
 | [irisnet/awesome](https://github.com/irisnet/awesome) | irisnet | 6 |
 | [xathrya/awesome-list](https://github.com/xathrya/awesome-list) | xathrya | 6 |
