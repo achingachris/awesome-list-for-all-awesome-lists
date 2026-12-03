@@ -4,7 +4,7 @@
     "name": "awesome",
     "owner": "sindresorhus",
     "url": "https://github.com/sindresorhus/awesome",
-    "stars": 546313,
+    "stars": 546952,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -37,7 +37,7 @@
     "name": "awesome-list",
     "owner": "0xor0ne",
     "url": "https://github.com/0xor0ne/awesome-list",
-    "stars": 4314,
+    "stars": 4316,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -48,7 +48,7 @@
     "name": "awesome",
     "owner": "chartjs",
     "url": "https://github.com/chartjs/awesome",
-    "stars": 2742,
+    "stars": 2741,
     "visibility": "public",
     "archived": false,
     "default_branch": "master",
@@ -114,7 +114,7 @@
     "name": "awesome",
     "owner": "shenwei356",
     "url": "https://github.com/shenwei356/awesome",
-    "stars": 775,
+    "stars": 776,
     "visibility": "public",
     "archived": false,
     "default_branch": "master",
@@ -253,17 +253,6 @@
     "clone_url": "https://github.com/firasuke/awesome.git"
   },
   {
-    "repository_full_name": "ScoopInstaller/Awesome",
-    "name": "Awesome",
-    "owner": "ScoopInstaller",
-    "url": "https://github.com/ScoopInstaller/Awesome",
-    "stars": 253,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "master",
-    "clone_url": "https://github.com/ScoopInstaller/Awesome.git"
-  },
-  {
     "repository_full_name": "itenfay/Awesome",
     "name": "Awesome",
     "owner": "itenfay",
@@ -273,6 +262,17 @@
     "archived": false,
     "default_branch": "master",
     "clone_url": "https://github.com/itenfay/Awesome.git"
+  },
+  {
+    "repository_full_name": "ScoopInstaller/Awesome",
+    "name": "Awesome",
+    "owner": "ScoopInstaller",
+    "url": "https://github.com/ScoopInstaller/Awesome",
+    "stars": 252,
+    "visibility": "public",
+    "archived": false,
+    "default_branch": "master",
+    "clone_url": "https://github.com/ScoopInstaller/Awesome.git"
   },
   {
     "repository_full_name": "wangzzu/awesome",
@@ -1496,17 +1496,6 @@
     "clone_url": "https://github.com/itkpi/awesome-list.git"
   },
   {
-    "repository_full_name": "OffensiveBrute/awesome-list",
-    "name": "awesome-list",
-    "owner": "OffensiveBrute",
-    "url": "https://github.com/OffensiveBrute/awesome-list",
-    "stars": 2,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "main",
-    "clone_url": "https://github.com/OffensiveBrute/awesome-list.git"
-  },
-  {
     "repository_full_name": "SAAITAAMAA/awesome-list",
     "name": "awesome-list",
     "owner": "SAAITAAMAA",
@@ -1791,6 +1780,17 @@
     "archived": false,
     "default_branch": "main",
     "clone_url": "https://github.com/NAMATOVU-CHRISTINE/awesome-list.git"
+  },
+  {
+    "repository_full_name": "OffensiveBrute/awesome-list",
+    "name": "awesome-list",
+    "owner": "OffensiveBrute",
+    "url": "https://github.com/OffensiveBrute/awesome-list",
+    "stars": 1,
+    "visibility": "public",
+    "archived": false,
+    "default_branch": "main",
+    "clone_url": "https://github.com/OffensiveBrute/awesome-list.git"
   },
   {
     "repository_full_name": "piepin/awesome-list",
@@ -8259,17 +8259,6 @@
     "archived": false,
     "default_branch": "master",
     "clone_url": "https://github.com/WilliamOMG/awesome-list.git"
-  },
-  {
-    "repository_full_name": "wjk22/awesome-list",
-    "name": "awesome-list",
-    "owner": "wjk22",
-    "url": "https://github.com/wjk22/awesome-list",
-    "stars": 0,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "main",
-    "clone_url": "https://github.com/wjk22/awesome-list.git"
   },
   {
     "repository_full_name": "wsrhit/awesome-list",

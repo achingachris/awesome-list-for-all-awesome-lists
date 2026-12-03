@@ -4,10 +4,10 @@ An automatically updated directory of GitHub repositories whose names are exactl
 
 ## Summary
 
-- **787 repositories total**
+- **786 repositories total**
 - **100** named `awesome`
-- **687** named `awesome-list`
-- Last updated: **2026-12-02**
+- **686** named `awesome-list`
+- Last updated: **2026-12-03**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,17 +15,17 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 546,313 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 546,952 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,008 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,556 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,314 |
-| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,742 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,316 |
+| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,741 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,713 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,752 |
 | [alpine-collective/awesome](https://github.com/alpine-collective/awesome) | alpine-collective | 1,099 |
 | [Rocketseat/awesome](https://github.com/Rocketseat/awesome) | Rocketseat | 1,086 |
 | [YOURLS/awesome](https://github.com/YOURLS/awesome) | YOURLS | 1,054 |
-| [shenwei356/awesome](https://github.com/shenwei356/awesome) | shenwei356 | 775 |
+| [shenwei356/awesome](https://github.com/shenwei356/awesome) | shenwei356 | 776 |
 | [craftcms/awesome](https://github.com/craftcms/awesome) | craftcms | 547 |
 | [ityouknow/awesome-list](https://github.com/ityouknow/awesome-list) | ityouknow | 538 |
 | [trendmicro-frontend/awesome](https://github.com/trendmicro-frontend/awesome) | trendmicro-frontend | 452 |
@@ -38,8 +38,8 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [Level/awesome](https://github.com/Level/awesome) | Level | 315 |
 | [ziyi2/awesome](https://github.com/ziyi2/awesome) | ziyi2 | 288 |
 | [firasuke/awesome](https://github.com/firasuke/awesome) | firasuke | 267 |
-| [ScoopInstaller/Awesome](https://github.com/ScoopInstaller/Awesome) | ScoopInstaller | 253 |
 | [itenfay/Awesome](https://github.com/itenfay/Awesome) | itenfay | 252 |
+| [ScoopInstaller/Awesome](https://github.com/ScoopInstaller/Awesome) | ScoopInstaller | 252 |
 | [wangzzu/awesome](https://github.com/wangzzu/awesome) | wangzzu | 226 |
 | [planetruby/awesome](https://github.com/planetruby/awesome) | planetruby | 210 |
 | [modrinth/awesome](https://github.com/modrinth/awesome) | modrinth | 202 |
@@ -151,7 +151,6 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [erikgregorywebb/awesome-list](https://github.com/erikgregorywebb/awesome-list) | erikgregorywebb | 2 |
 | [gpproton/awesome-list](https://github.com/gpproton/awesome-list) | gpproton | 2 |
 | [itkpi/awesome-list](https://github.com/itkpi/awesome-list) | itkpi | 2 |
-| [OffensiveBrute/awesome-list](https://github.com/OffensiveBrute/awesome-list) | OffensiveBrute | 2 |
 | [SAAITAAMAA/awesome-list](https://github.com/SAAITAAMAA/awesome-list) | SAAITAAMAA | 2 |
 | [TIDES-transit/awesome-list](https://github.com/TIDES-transit/awesome-list) | TIDES-transit | 2 |
 | [vim-sc/awesome-list](https://github.com/vim-sc/awesome-list) | vim-sc | 2 |
@@ -178,6 +177,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [kolaarionvull/awesome-list](https://github.com/kolaarionvull/awesome-list) | kolaarionvull | 1 |
 | [Mephimeow/awesome-list](https://github.com/Mephimeow/awesome-list) | Mephimeow | 1 |
 | [NAMATOVU-CHRISTINE/awesome-list](https://github.com/NAMATOVU-CHRISTINE/awesome-list) | NAMATOVU-CHRISTINE | 1 |
+| [OffensiveBrute/awesome-list](https://github.com/OffensiveBrute/awesome-list) | OffensiveBrute | 1 |
 | [piepin/awesome-list](https://github.com/piepin/awesome-list) | piepin | 1 |
 | [r2nw/awesome-list](https://github.com/r2nw/awesome-list) | r2nw | 1 |
 | [rehank0678/awesome-list](https://github.com/rehank0678/awesome-list) | rehank0678 | 1 |
@@ -766,7 +766,6 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [wenxuefeng3930/awesome-list](https://github.com/wenxuefeng3930/awesome-list) | wenxuefeng3930 | 0 |
 | [wernerliechti/awesome-list](https://github.com/wernerliechti/awesome-list) | wernerliechti | 0 |
 | [WilliamOMG/awesome-list](https://github.com/WilliamOMG/awesome-list) | WilliamOMG | 0 |
-| [wjk22/awesome-list](https://github.com/wjk22/awesome-list) | wjk22 | 0 |
 | [wsrhit/awesome-list](https://github.com/wsrhit/awesome-list) | wsrhit | 0 |
 | [wulin-challenge/awesome-list](https://github.com/wulin-challenge/awesome-list) | wulin-challenge | 0 |
 | [x3m444/awesome-list](https://github.com/x3m444/awesome-list) | x3m444 | 0 |
