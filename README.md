@@ -15,10 +15,10 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 547,857 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 548,048 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,008 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,557 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,335 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,337 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,741 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,713 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,752 |
@@ -141,12 +141,12 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [Kevnz/awesome-list](https://github.com/Kevnz/awesome-list) | Kevnz | 4 |
 | [LearningOS/awesome-list](https://github.com/LearningOS/awesome-list) | LearningOS | 4 |
 | [MIS-GrApH-AI/awesome-list](https://github.com/MIS-GrApH-AI/awesome-list) | MIS-GrApH-AI | 4 |
+| [thirstyeggplant/awesome-list](https://github.com/thirstyeggplant/awesome-list) | thirstyeggplant | 4 |
 | [xueyufish/awesome-list](https://github.com/xueyufish/awesome-list) | xueyufish | 4 |
 | [AngelDevIndie/awesome-list](https://github.com/AngelDevIndie/awesome-list) | AngelDevIndie | 3 |
 | [Chr15t0pher/awesome-list](https://github.com/Chr15t0pher/awesome-list) | Chr15t0pher | 3 |
 | [netveil/Awesome-List](https://github.com/netveil/Awesome-List) | netveil | 3 |
 | [plain-JavaScript/awesome-list](https://github.com/plain-JavaScript/awesome-list) | plain-JavaScript | 3 |
-| [thirstyeggplant/awesome-list](https://github.com/thirstyeggplant/awesome-list) | thirstyeggplant | 3 |
 | [chalettu/awesome-list](https://github.com/chalettu/awesome-list) | chalettu | 2 |
 | [erikgregorywebb/awesome-list](https://github.com/erikgregorywebb/awesome-list) | erikgregorywebb | 2 |
 | [gpproton/awesome-list](https://github.com/gpproton/awesome-list) | gpproton | 2 |

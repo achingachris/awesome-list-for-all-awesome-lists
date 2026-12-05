@@ -4,7 +4,7 @@
     "name": "awesome",
     "owner": "sindresorhus",
     "url": "https://github.com/sindresorhus/awesome",
-    "stars": 547857,
+    "stars": 548048,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -37,7 +37,7 @@
     "name": "awesome-list",
     "owner": "0xor0ne",
     "url": "https://github.com/0xor0ne/awesome-list",
-    "stars": 4335,
+    "stars": 4337,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -1386,6 +1386,17 @@
     "clone_url": "https://github.com/MIS-GrApH-AI/awesome-list.git"
   },
   {
+    "repository_full_name": "thirstyeggplant/awesome-list",
+    "name": "awesome-list",
+    "owner": "thirstyeggplant",
+    "url": "https://github.com/thirstyeggplant/awesome-list",
+    "stars": 4,
+    "visibility": "public",
+    "archived": false,
+    "default_branch": "main",
+    "clone_url": "https://github.com/thirstyeggplant/awesome-list.git"
+  },
+  {
     "repository_full_name": "xueyufish/awesome-list",
     "name": "awesome-list",
     "owner": "xueyufish",
@@ -1439,17 +1450,6 @@
     "archived": false,
     "default_branch": "main",
     "clone_url": "https://github.com/plain-JavaScript/awesome-list.git"
-  },
-  {
-    "repository_full_name": "thirstyeggplant/awesome-list",
-    "name": "awesome-list",
-    "owner": "thirstyeggplant",
-    "url": "https://github.com/thirstyeggplant/awesome-list",
-    "stars": 3,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "main",
-    "clone_url": "https://github.com/thirstyeggplant/awesome-list.git"
   },
   {
     "repository_full_name": "chalettu/awesome-list",
