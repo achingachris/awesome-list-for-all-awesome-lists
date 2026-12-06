@@ -15,8 +15,8 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 548,301 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,009 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 548,572 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,010 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,556 |
 | [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,338 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,741 |
@@ -46,7 +46,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [GB28181/Awesome](https://github.com/GB28181/Awesome) | GB28181 | 198 |
 | [Wscats/awesome](https://github.com/Wscats/awesome) | Wscats | 191 |
 | [TheHive-Project/awesome](https://github.com/TheHive-Project/awesome) | TheHive-Project | 186 |
-| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 183 |
+| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 184 |
 | [hdl/awesome](https://github.com/hdl/awesome) | hdl | 181 |
 | [janl/awesome](https://github.com/janl/awesome) | janl | 176 |
 | [effector/awesome](https://github.com/effector/awesome) | effector | 174 |
@@ -56,10 +56,10 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [lencx/awesome](https://github.com/lencx/awesome) | lencx | 145 |
 | [osvaldokalvaitir/awesome](https://github.com/osvaldokalvaitir/awesome) | osvaldokalvaitir | 140 |
 | [Milkdown/awesome](https://github.com/Milkdown/awesome) | Milkdown | 133 |
-| [fal-ai/awesome](https://github.com/fal-ai/awesome) | fal-ai | 128 |
+| [fal-ai/awesome](https://github.com/fal-ai/awesome) | fal-ai | 129 |
 | [setkeh/Awesome](https://github.com/setkeh/Awesome) | setkeh | 119 |
 | [LiveUI/Awesome](https://github.com/LiveUI/Awesome) | LiveUI | 105 |
-| [skyrocknroll/awesome](https://github.com/skyrocknroll/awesome) | skyrocknroll | 104 |
+| [skyrocknroll/awesome](https://github.com/skyrocknroll/awesome) | skyrocknroll | 105 |
 | [proudcloud/awesome](https://github.com/proudcloud/awesome) | proudcloud | 99 |
 | [tendermint/awesome](https://github.com/tendermint/awesome) | tendermint | 96 |
 | [bangumi-data/awesome](https://github.com/bangumi-data/awesome) | bangumi-data | 94 |
@@ -334,6 +334,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [dineshkatta2802/Awesome-List](https://github.com/dineshkatta2802/Awesome-List) | dineshkatta2802 | 0 |
 | [DIPDV/awesome-list](https://github.com/DIPDV/awesome-list) | DIPDV | 0 |
 | [Direnol/awesome-list](https://github.com/Direnol/awesome-list) | Direnol | 0 |
+| [dizthebot/awesome-list](https://github.com/dizthebot/awesome-list) | dizthebot | 0 |
 | [dlliubing/awesome-list](https://github.com/dlliubing/awesome-list) | dlliubing | 0 |
 | [dmg1801/awesome-list](https://github.com/dmg1801/awesome-list) | dmg1801 | 0 |
 | [dongvng/awesome-list](https://github.com/dongvng/awesome-list) | dongvng | 0 |
@@ -691,7 +692,6 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [srjpn/awesome-list](https://github.com/srjpn/awesome-list) | srjpn | 0 |
 | [ssun3/awesome-list](https://github.com/ssun3/awesome-list) | ssun3 | 0 |
 | [staner70/awesome-list](https://github.com/staner70/awesome-list) | staner70 | 0 |
-| [starredjaco/awesome-list](https://github.com/starredjaco/awesome-list) | starredjaco | 0 |
 | [StephaneTy-Pro/awesome-list](https://github.com/StephaneTy-Pro/awesome-list) | StephaneTy-Pro | 0 |
 | [stoneNo/awesome-list](https://github.com/stoneNo/awesome-list) | stoneNo | 0 |
 | [su69ar/awesome-list](https://github.com/su69ar/awesome-list) | su69ar | 0 |
