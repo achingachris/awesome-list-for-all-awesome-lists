@@ -4,10 +4,10 @@ An automatically updated directory of GitHub repositories whose names are exactl
 
 ## Summary
 
-- **786 repositories total**
+- **785 repositories total**
 - **100** named `awesome`
-- **686** named `awesome-list`
-- Last updated: **2026-12-06**
+- **685** named `awesome-list`
+- Last updated: **2026-12-07**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,9 +15,9 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 548,572 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,010 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,556 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 548,876 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,011 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,555 |
 | [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,338 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,741 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,713 |
@@ -532,7 +532,6 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [Marrioairo369/awesome-list](https://github.com/Marrioairo369/awesome-list) | Marrioairo369 | 0 |
 | [Mason44-S/awesome-list](https://github.com/Mason44-S/awesome-list) | Mason44-S | 0 |
 | [math4mad/awesome-list](https://github.com/math4mad/awesome-list) | math4mad | 0 |
-| [MaximeVDA/awesome-list](https://github.com/MaximeVDA/awesome-list) | MaximeVDA | 0 |
 | [MaxZhou117/awesome-list](https://github.com/MaxZhou117/awesome-list) | MaxZhou117 | 0 |
 | [mellow8/awesome-list](https://github.com/mellow8/awesome-list) | mellow8 | 0 |
 | [mengualp/awesome-list](https://github.com/mengualp/awesome-list) | mengualp | 0 |
