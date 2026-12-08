@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **785 repositories total**
 - **100** named `awesome`
 - **685** named `awesome-list`
-- Last updated: **2026-12-07**
+- Last updated: **2026-12-08**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,11 +15,11 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 548,876 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 549,180 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,011 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,555 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,338 |
-| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,741 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,556 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,339 |
+| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,742 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,713 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,753 |
 | [alpine-collective/awesome](https://github.com/alpine-collective/awesome) | alpine-collective | 1,099 |
@@ -29,12 +29,12 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [craftcms/awesome](https://github.com/craftcms/awesome) | craftcms | 547 |
 | [ityouknow/awesome-list](https://github.com/ityouknow/awesome-list) | ityouknow | 538 |
 | [trendmicro-frontend/awesome](https://github.com/trendmicro-frontend/awesome) | trendmicro-frontend | 452 |
-| [feature-sliced/awesome](https://github.com/feature-sliced/awesome) | feature-sliced | 421 |
+| [feature-sliced/awesome](https://github.com/feature-sliced/awesome) | feature-sliced | 420 |
 | [better-auth/awesome](https://github.com/better-auth/awesome) | better-auth | 400 |
 | [TommyZihao/Awesome](https://github.com/TommyZihao/Awesome) | TommyZihao | 373 |
 | [icopy-site/awesome](https://github.com/icopy-site/awesome) | icopy-site | 352 |
 | [mdx-js/awesome](https://github.com/mdx-js/awesome) | mdx-js | 338 |
-| [component-driven/awesome-list](https://github.com/component-driven/awesome-list) | component-driven | 337 |
+| [component-driven/awesome-list](https://github.com/component-driven/awesome-list) | component-driven | 336 |
 | [Level/awesome](https://github.com/Level/awesome) | Level | 315 |
 | [ziyi2/awesome](https://github.com/ziyi2/awesome) | ziyi2 | 288 |
 | [firasuke/awesome](https://github.com/firasuke/awesome) | firasuke | 267 |
@@ -46,7 +46,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [GB28181/Awesome](https://github.com/GB28181/Awesome) | GB28181 | 198 |
 | [Wscats/awesome](https://github.com/Wscats/awesome) | Wscats | 191 |
 | [TheHive-Project/awesome](https://github.com/TheHive-Project/awesome) | TheHive-Project | 186 |
-| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 184 |
+| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 185 |
 | [hdl/awesome](https://github.com/hdl/awesome) | hdl | 181 |
 | [janl/awesome](https://github.com/janl/awesome) | janl | 176 |
 | [effector/awesome](https://github.com/effector/awesome) | effector | 174 |
@@ -65,7 +65,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [bangumi-data/awesome](https://github.com/bangumi-data/awesome) | bangumi-data | 94 |
 | [webusb/awesome](https://github.com/webusb/awesome) | webusb | 92 |
 | [shinokada/awesome](https://github.com/shinokada/awesome) | shinokada | 91 |
-| [erbanku/awesome](https://github.com/erbanku/awesome) | erbanku | 89 |
+| [erbanku/awesome](https://github.com/erbanku/awesome) | erbanku | 90 |
 | [suyear/awesome](https://github.com/suyear/awesome) | suyear | 85 |
 | [HyperDbg/awesome](https://github.com/HyperDbg/awesome) | HyperDbg | 84 |
 | [seapy/awesome](https://github.com/seapy/awesome) | seapy | 84 |
