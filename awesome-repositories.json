@@ -4,7 +4,7 @@
     "name": "awesome",
     "owner": "sindresorhus",
     "url": "https://github.com/sindresorhus/awesome",
-    "stars": 550012,
+    "stars": 550544,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -37,7 +37,7 @@
     "name": "awesome-list",
     "owner": "0xor0ne",
     "url": "https://github.com/0xor0ne/awesome-list",
-    "stars": 4343,
+    "stars": 4344,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -48,7 +48,7 @@
     "name": "awesome",
     "owner": "chartjs",
     "url": "https://github.com/chartjs/awesome",
-    "stars": 2743,
+    "stars": 2744,
     "visibility": "public",
     "archived": false,
     "default_branch": "master",
@@ -92,7 +92,7 @@
     "name": "awesome",
     "owner": "Rocketseat",
     "url": "https://github.com/Rocketseat/awesome",
-    "stars": 1086,
+    "stars": 1087,
     "visibility": "public",
     "archived": false,
     "default_branch": "master",
@@ -1714,17 +1714,6 @@
     "archived": false,
     "default_branch": "master",
     "clone_url": "https://github.com/Jieyab89/awesome-list.git"
-  },
-  {
-    "repository_full_name": "JoeKarow/awesome-list",
-    "name": "awesome-list",
-    "owner": "JoeKarow",
-    "url": "https://github.com/JoeKarow/awesome-list",
-    "stars": 1,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "main",
-    "clone_url": "https://github.com/JoeKarow/awesome-list.git"
   },
   {
     "repository_full_name": "julienherrero/awesome-list",
@@ -3452,17 +3441,6 @@
     "archived": false,
     "default_branch": "main",
     "clone_url": "https://github.com/DiegoGruhn/awesome-list.git"
-  },
-  {
-    "repository_full_name": "digitalatlantique/awesome-list",
-    "name": "awesome-list",
-    "owner": "digitalatlantique",
-    "url": "https://github.com/digitalatlantique/awesome-list",
-    "stars": 0,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "master",
-    "clone_url": "https://github.com/digitalatlantique/awesome-list.git"
   },
   {
     "repository_full_name": "DileepChintu1/awesome-list",
