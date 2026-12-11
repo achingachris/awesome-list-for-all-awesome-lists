@@ -4,10 +4,10 @@ An automatically updated directory of GitHub repositories whose names are exactl
 
 ## Summary
 
-- **783 repositories total**
+- **782 repositories total**
 - **100** named `awesome`
-- **683** named `awesome-list`
-- Last updated: **2026-12-10**
+- **682** named `awesome-list`
+- Last updated: **2026-12-11**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,16 +15,16 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 550,544 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,011 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 551,096 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,012 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,555 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,344 |
-| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,744 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,348 |
+| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,743 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,713 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,754 |
 | [alpine-collective/awesome](https://github.com/alpine-collective/awesome) | alpine-collective | 1,100 |
-| [Rocketseat/awesome](https://github.com/Rocketseat/awesome) | Rocketseat | 1,087 |
-| [YOURLS/awesome](https://github.com/YOURLS/awesome) | YOURLS | 1,056 |
+| [Rocketseat/awesome](https://github.com/Rocketseat/awesome) | Rocketseat | 1,088 |
+| [YOURLS/awesome](https://github.com/YOURLS/awesome) | YOURLS | 1,057 |
 | [shenwei356/awesome](https://github.com/shenwei356/awesome) | shenwei356 | 778 |
 | [craftcms/awesome](https://github.com/craftcms/awesome) | craftcms | 547 |
 | [ityouknow/awesome-list](https://github.com/ityouknow/awesome-list) | ityouknow | 538 |
@@ -37,13 +37,13 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [component-driven/awesome-list](https://github.com/component-driven/awesome-list) | component-driven | 336 |
 | [Level/awesome](https://github.com/Level/awesome) | Level | 315 |
 | [ziyi2/awesome](https://github.com/ziyi2/awesome) | ziyi2 | 288 |
-| [firasuke/awesome](https://github.com/firasuke/awesome) | firasuke | 267 |
+| [firasuke/awesome](https://github.com/firasuke/awesome) | firasuke | 266 |
+| [itenfay/Awesome](https://github.com/itenfay/Awesome) | itenfay | 253 |
 | [ScoopInstaller/Awesome](https://github.com/ScoopInstaller/Awesome) | ScoopInstaller | 253 |
-| [itenfay/Awesome](https://github.com/itenfay/Awesome) | itenfay | 252 |
 | [wangzzu/awesome](https://github.com/wangzzu/awesome) | wangzzu | 226 |
 | [planetruby/awesome](https://github.com/planetruby/awesome) | planetruby | 210 |
-| [modrinth/awesome](https://github.com/modrinth/awesome) | modrinth | 202 |
-| [GB28181/Awesome](https://github.com/GB28181/Awesome) | GB28181 | 198 |
+| [modrinth/awesome](https://github.com/modrinth/awesome) | modrinth | 203 |
+| [GB28181/Awesome](https://github.com/GB28181/Awesome) | GB28181 | 197 |
 | [Wscats/awesome](https://github.com/Wscats/awesome) | Wscats | 191 |
 | [TheHive-Project/awesome](https://github.com/TheHive-Project/awesome) | TheHive-Project | 186 |
 | [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 185 |
@@ -792,7 +792,6 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [zhured/awesome-list](https://github.com/zhured/awesome-list) | zhured | 0 |
 | [ziyekudeng/awesome-list](https://github.com/ziyekudeng/awesome-list) | ziyekudeng | 0 |
 | [zjarci/awesome-list](https://github.com/zjarci/awesome-list) | zjarci | 0 |
-| [zlc000190/awesome-list](https://github.com/zlc000190/awesome-list) | zlc000190 | 0 |
 | [zofuthan/awesome-list](https://github.com/zofuthan/awesome-list) | zofuthan | 0 |
 | [zr940326/awesome-list](https://github.com/zr940326/awesome-list) | zr940326 | 0 |
 | [zywsky/awesome-list](https://github.com/zywsky/awesome-list) | zywsky | 0 |
