@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **782 repositories total**
 - **100** named `awesome`
 - **682** named `awesome-list`
-- Last updated: **2026-12-13**
+- Last updated: **2026-12-14**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,10 +15,10 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 552,095 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,013 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,556 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,349 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 552,700 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,014 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,557 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,354 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,744 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,713 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,755 |
@@ -51,8 +51,8 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [janl/awesome](https://github.com/janl/awesome) | janl | 176 |
 | [effector/awesome](https://github.com/effector/awesome) | effector | 174 |
 | [statamic/awesome](https://github.com/statamic/awesome) _(archived)_ | statamic | 169 |
+| [ecosyste-ms/awesome](https://github.com/ecosyste-ms/awesome) | ecosyste-ms | 150 |
 | [jtoy/awesome](https://github.com/jtoy/awesome) | jtoy | 150 |
-| [ecosyste-ms/awesome](https://github.com/ecosyste-ms/awesome) | ecosyste-ms | 149 |
 | [lencx/awesome](https://github.com/lencx/awesome) | lencx | 146 |
 | [osvaldokalvaitir/awesome](https://github.com/osvaldokalvaitir/awesome) | osvaldokalvaitir | 140 |
 | [Milkdown/awesome](https://github.com/Milkdown/awesome) | Milkdown | 134 |
