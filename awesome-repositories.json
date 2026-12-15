@@ -4,7 +4,7 @@
     "name": "awesome",
     "owner": "sindresorhus",
     "url": "https://github.com/sindresorhus/awesome",
-    "stars": 552700,
+    "stars": 553277,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -114,7 +114,7 @@
     "name": "awesome",
     "owner": "shenwei356",
     "url": "https://github.com/shenwei356/awesome",
-    "stars": 778,
+    "stars": 777,
     "visibility": "public",
     "archived": false,
     "default_branch": "master",
@@ -400,7 +400,7 @@
     "name": "awesome",
     "owner": "ecosyste-ms",
     "url": "https://github.com/ecosyste-ms/awesome",
-    "stars": 150,
+    "stars": 152,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -473,6 +473,17 @@
     "clone_url": "https://github.com/setkeh/Awesome.git"
   },
   {
+    "repository_full_name": "skyrocknroll/awesome",
+    "name": "awesome",
+    "owner": "skyrocknroll",
+    "url": "https://github.com/skyrocknroll/awesome",
+    "stars": 106,
+    "visibility": "public",
+    "archived": false,
+    "default_branch": "master",
+    "clone_url": "https://github.com/skyrocknroll/awesome.git"
+  },
+  {
     "repository_full_name": "LiveUI/Awesome",
     "name": "Awesome",
     "owner": "LiveUI",
@@ -482,17 +493,6 @@
     "archived": false,
     "default_branch": "master",
     "clone_url": "https://github.com/LiveUI/Awesome.git"
-  },
-  {
-    "repository_full_name": "skyrocknroll/awesome",
-    "name": "awesome",
-    "owner": "skyrocknroll",
-    "url": "https://github.com/skyrocknroll/awesome",
-    "stars": 105,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "master",
-    "clone_url": "https://github.com/skyrocknroll/awesome.git"
   },
   {
     "repository_full_name": "proudcloud/awesome",
@@ -719,7 +719,7 @@
     "name": "awesome",
     "owner": "caido-community",
     "url": "https://github.com/caido-community/awesome",
-    "stars": 50,
+    "stars": 51,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
