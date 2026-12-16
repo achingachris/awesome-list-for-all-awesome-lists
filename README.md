@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **782 repositories total**
 - **100** named `awesome`
 - **682** named `awesome-list`
-- Last updated: **2026-12-15**
+- Last updated: **2026-12-16**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,10 +15,10 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 553,277 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 553,568 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,014 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,557 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,354 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,558 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,356 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,744 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,713 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,755 |
@@ -32,7 +32,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [feature-sliced/awesome](https://github.com/feature-sliced/awesome) | feature-sliced | 422 |
 | [better-auth/awesome](https://github.com/better-auth/awesome) | better-auth | 400 |
 | [TommyZihao/Awesome](https://github.com/TommyZihao/Awesome) | TommyZihao | 373 |
-| [icopy-site/awesome](https://github.com/icopy-site/awesome) | icopy-site | 352 |
+| [icopy-site/awesome](https://github.com/icopy-site/awesome) | icopy-site | 351 |
 | [mdx-js/awesome](https://github.com/mdx-js/awesome) | mdx-js | 338 |
 | [component-driven/awesome-list](https://github.com/component-driven/awesome-list) | component-driven | 336 |
 | [Level/awesome](https://github.com/Level/awesome) | Level | 315 |
@@ -65,7 +65,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [bangumi-data/awesome](https://github.com/bangumi-data/awesome) | bangumi-data | 94 |
 | [webusb/awesome](https://github.com/webusb/awesome) | webusb | 92 |
 | [shinokada/awesome](https://github.com/shinokada/awesome) | shinokada | 91 |
-| [erbanku/awesome](https://github.com/erbanku/awesome) | erbanku | 89 |
+| [erbanku/awesome](https://github.com/erbanku/awesome) | erbanku | 88 |
 | [suyear/awesome](https://github.com/suyear/awesome) | suyear | 85 |
 | [tribixbite/awesome](https://github.com/tribixbite/awesome) | tribixbite | 85 |
 | [HyperDbg/awesome](https://github.com/HyperDbg/awesome) | HyperDbg | 84 |
@@ -80,7 +80,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [pghacking/awesome](https://github.com/pghacking/awesome) | pghacking | 57 |
 | [lisniuse/awesome](https://github.com/lisniuse/awesome) | lisniuse | 56 |
 | [bnb-chain/awesome](https://github.com/bnb-chain/awesome) | bnb-chain | 54 |
-| [caido-community/awesome](https://github.com/caido-community/awesome) | caido-community | 51 |
+| [caido-community/awesome](https://github.com/caido-community/awesome) | caido-community | 52 |
 | [nodgear/Awesome](https://github.com/nodgear/Awesome) | nodgear | 49 |
 | [ItIsMeCall911/Awesome](https://github.com/ItIsMeCall911/Awesome) | ItIsMeCall911 | 48 |
 | [LuNiZz/awesome](https://github.com/LuNiZz/awesome) | LuNiZz | 48 |
@@ -195,7 +195,6 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [123wangpengwei/awesome-list](https://github.com/123wangpengwei/awesome-list) | 123wangpengwei | 0 |
 | [1parmsingh/awesome-list](https://github.com/1parmsingh/awesome-list) | 1parmsingh | 0 |
 | [2733284198/awesome-list](https://github.com/2733284198/awesome-list) | 2733284198 | 0 |
-| [2scotoyoumu/awesome-list](https://github.com/2scotoyoumu/awesome-list) | 2scotoyoumu | 0 |
 | [333c/awesome-list](https://github.com/333c/awesome-list) | 333c | 0 |
 | [3dflo/awesome-list](https://github.com/3dflo/awesome-list) | 3dflo | 0 |
 | [442716649/awesome-list](https://github.com/442716649/awesome-list) | 442716649 | 0 |
@@ -469,6 +468,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [Kensmithadams/awesome-List](https://github.com/Kensmithadams/awesome-List) | Kensmithadams | 0 |
 | [khauta/awesome-list](https://github.com/khauta/awesome-list) | khauta | 0 |
 | [kiosuper/awesome-list](https://github.com/kiosuper/awesome-list) | kiosuper | 0 |
+| [kkkmkw97/awesome-list](https://github.com/kkkmkw97/awesome-list) | kkkmkw97 | 0 |
 | [Koanda/awesome-list](https://github.com/Koanda/awesome-list) | Koanda | 0 |
 | [kohrongying/awesome-list](https://github.com/kohrongying/awesome-list) _(archived)_ | kohrongying | 0 |
 | [KouweiLee/awesome-list](https://github.com/KouweiLee/awesome-list) | KouweiLee | 0 |
