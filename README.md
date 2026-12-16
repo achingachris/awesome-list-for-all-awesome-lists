@@ -15,13 +15,13 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 553,568 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,014 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,558 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,356 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 553,750 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,013 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,557 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,355 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,744 |
-| [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,713 |
-| [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,755 |
+| [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,712 |
+| [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,754 |
 | [alpine-collective/awesome](https://github.com/alpine-collective/awesome) | alpine-collective | 1,100 |
 | [Rocketseat/awesome](https://github.com/Rocketseat/awesome) | Rocketseat | 1,088 |
 | [YOURLS/awesome](https://github.com/YOURLS/awesome) | YOURLS | 1,057 |
@@ -30,7 +30,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [ityouknow/awesome-list](https://github.com/ityouknow/awesome-list) | ityouknow | 538 |
 | [trendmicro-frontend/awesome](https://github.com/trendmicro-frontend/awesome) | trendmicro-frontend | 452 |
 | [feature-sliced/awesome](https://github.com/feature-sliced/awesome) | feature-sliced | 422 |
-| [better-auth/awesome](https://github.com/better-auth/awesome) | better-auth | 400 |
+| [better-auth/awesome](https://github.com/better-auth/awesome) | better-auth | 401 |
 | [TommyZihao/Awesome](https://github.com/TommyZihao/Awesome) | TommyZihao | 373 |
 | [icopy-site/awesome](https://github.com/icopy-site/awesome) | icopy-site | 351 |
 | [mdx-js/awesome](https://github.com/mdx-js/awesome) | mdx-js | 338 |
@@ -45,8 +45,8 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [modrinth/awesome](https://github.com/modrinth/awesome) | modrinth | 203 |
 | [GB28181/Awesome](https://github.com/GB28181/Awesome) | GB28181 | 197 |
 | [Wscats/awesome](https://github.com/Wscats/awesome) | Wscats | 191 |
+| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 186 |
 | [TheHive-Project/awesome](https://github.com/TheHive-Project/awesome) | TheHive-Project | 186 |
-| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 185 |
 | [hdl/awesome](https://github.com/hdl/awesome) | hdl | 181 |
 | [janl/awesome](https://github.com/janl/awesome) | janl | 176 |
 | [effector/awesome](https://github.com/effector/awesome) | effector | 174 |
