@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **782 repositories total**
 - **100** named `awesome`
 - **682** named `awesome-list`
-- Last updated: **2026-12-17**
+- Last updated: **2026-12-18**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,11 +15,11 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 554,221 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,012 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,555 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,355 |
-| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,743 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 554,495 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,013 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,556 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,359 |
+| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,744 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,711 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,754 |
 | [alpine-collective/awesome](https://github.com/alpine-collective/awesome) | alpine-collective | 1,100 |
@@ -56,7 +56,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [lencx/awesome](https://github.com/lencx/awesome) | lencx | 146 |
 | [osvaldokalvaitir/awesome](https://github.com/osvaldokalvaitir/awesome) | osvaldokalvaitir | 140 |
 | [Milkdown/awesome](https://github.com/Milkdown/awesome) | Milkdown | 133 |
-| [fal-ai/awesome](https://github.com/fal-ai/awesome) | fal-ai | 129 |
+| [fal-ai/awesome](https://github.com/fal-ai/awesome) | fal-ai | 130 |
 | [setkeh/Awesome](https://github.com/setkeh/Awesome) | setkeh | 119 |
 | [skyrocknroll/awesome](https://github.com/skyrocknroll/awesome) | skyrocknroll | 106 |
 | [LiveUI/Awesome](https://github.com/LiveUI/Awesome) | LiveUI | 105 |
