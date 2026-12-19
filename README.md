@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **782 repositories total**
 - **100** named `awesome`
 - **682** named `awesome-list`
-- Last updated: **2026-12-18**
+- Last updated: **2026-12-19**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,10 +15,10 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 554,726 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 554,961 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,013 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,556 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,360 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,361 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,744 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,711 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,754 |
@@ -83,8 +83,8 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [caido-community/awesome](https://github.com/caido-community/awesome) | caido-community | 52 |
 | [nodgear/Awesome](https://github.com/nodgear/Awesome) | nodgear | 49 |
 | [ItIsMeCall911/Awesome](https://github.com/ItIsMeCall911/Awesome) | ItIsMeCall911 | 48 |
-| [LuNiZz/awesome](https://github.com/LuNiZz/awesome) | LuNiZz | 48 |
 | [evmos/awesome](https://github.com/evmos/awesome) _(archived)_ | evmos | 47 |
+| [LuNiZz/awesome](https://github.com/LuNiZz/awesome) | LuNiZz | 47 |
 | [FightingDesign/awesome](https://github.com/FightingDesign/awesome) | FightingDesign | 46 |
 | [osmosis-labs/awesome](https://github.com/osmosis-labs/awesome) _(archived)_ | osmosis-labs | 45 |
 | [meirwah/awesome](https://github.com/meirwah/awesome) | meirwah | 44 |
