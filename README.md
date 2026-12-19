@@ -15,11 +15,11 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 554,961 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,013 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,556 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 555,190 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,014 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,557 |
 | [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,361 |
-| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,744 |
+| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,745 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,711 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,754 |
 | [alpine-collective/awesome](https://github.com/alpine-collective/awesome) | alpine-collective | 1,100 |
