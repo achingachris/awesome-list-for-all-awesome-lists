@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **782 repositories total**
 - **100** named `awesome`
 - **682** named `awesome-list`
-- Last updated: **2026-12-20**
+- Last updated: **2026-12-21**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,10 +15,10 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 555,764 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,015 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 556,103 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,017 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,557 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,363 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,364 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,745 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,711 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,754 |
@@ -71,8 +71,8 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [HyperDbg/awesome](https://github.com/HyperDbg/awesome) | HyperDbg | 84 |
 | [seapy/awesome](https://github.com/seapy/awesome) | seapy | 84 |
 | [eiroca/awesome-list](https://github.com/eiroca/awesome-list) | eiroca | 83 |
-| [open-data-science/awesome](https://github.com/open-data-science/awesome) | open-data-science | 81 |
 | [beerandcodeteam/awesome-list](https://github.com/beerandcodeteam/awesome-list) | beerandcodeteam | 80 |
+| [open-data-science/awesome](https://github.com/open-data-science/awesome) | open-data-science | 80 |
 | [tomatophp/awesome](https://github.com/tomatophp/awesome) | tomatophp | 79 |
 | [simonecorsi/awesome](https://github.com/simonecorsi/awesome) _(archived)_ | simonecorsi | 78 |
 | [jhealy/awesome](https://github.com/jhealy/awesome) | jhealy | 71 |

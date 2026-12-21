@@ -4,7 +4,7 @@
     "name": "awesome",
     "owner": "sindresorhus",
     "url": "https://github.com/sindresorhus/awesome",
-    "stars": 555764,
+    "stars": 556103,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -15,7 +15,7 @@
     "name": "awesome",
     "owner": "awesomeWM",
     "url": "https://github.com/awesomeWM/awesome",
-    "stars": 7015,
+    "stars": 7017,
     "visibility": "public",
     "archived": false,
     "default_branch": "master",
@@ -37,7 +37,7 @@
     "name": "awesome-list",
     "owner": "0xor0ne",
     "url": "https://github.com/0xor0ne/awesome-list",
-    "stars": 4363,
+    "stars": 4364,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -616,17 +616,6 @@
     "clone_url": "https://github.com/eiroca/awesome-list.git"
   },
   {
-    "repository_full_name": "open-data-science/awesome",
-    "name": "awesome",
-    "owner": "open-data-science",
-    "url": "https://github.com/open-data-science/awesome",
-    "stars": 81,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "master",
-    "clone_url": "https://github.com/open-data-science/awesome.git"
-  },
-  {
     "repository_full_name": "beerandcodeteam/awesome-list",
     "name": "awesome-list",
     "owner": "beerandcodeteam",
@@ -636,6 +625,17 @@
     "archived": false,
     "default_branch": "main",
     "clone_url": "https://github.com/beerandcodeteam/awesome-list.git"
+  },
+  {
+    "repository_full_name": "open-data-science/awesome",
+    "name": "awesome",
+    "owner": "open-data-science",
+    "url": "https://github.com/open-data-science/awesome",
+    "stars": 80,
+    "visibility": "public",
+    "archived": false,
+    "default_branch": "master",
+    "clone_url": "https://github.com/open-data-science/awesome.git"
   },
   {
     "repository_full_name": "tomatophp/awesome",
