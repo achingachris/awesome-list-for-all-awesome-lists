@@ -4,7 +4,7 @@
     "name": "awesome",
     "owner": "sindresorhus",
     "url": "https://github.com/sindresorhus/awesome",
-    "stars": 556615,
+    "stars": 556887,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -15,7 +15,7 @@
     "name": "awesome",
     "owner": "awesomeWM",
     "url": "https://github.com/awesomeWM/awesome",
-    "stars": 7017,
+    "stars": 7018,
     "visibility": "public",
     "archived": false,
     "default_branch": "master",
@@ -103,7 +103,7 @@
     "name": "awesome",
     "owner": "YOURLS",
     "url": "https://github.com/YOURLS/awesome",
-    "stars": 1059,
+    "stars": 1060,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -561,6 +561,17 @@
     "clone_url": "https://github.com/erbanku/awesome.git"
   },
   {
+    "repository_full_name": "HyperDbg/awesome",
+    "name": "awesome",
+    "owner": "HyperDbg",
+    "url": "https://github.com/HyperDbg/awesome",
+    "stars": 85,
+    "visibility": "public",
+    "archived": false,
+    "default_branch": "master",
+    "clone_url": "https://github.com/HyperDbg/awesome.git"
+  },
+  {
     "repository_full_name": "suyear/awesome",
     "name": "awesome",
     "owner": "suyear",
@@ -581,17 +592,6 @@
     "archived": false,
     "default_branch": "main",
     "clone_url": "https://github.com/tribixbite/awesome.git"
-  },
-  {
-    "repository_full_name": "HyperDbg/awesome",
-    "name": "awesome",
-    "owner": "HyperDbg",
-    "url": "https://github.com/HyperDbg/awesome",
-    "stars": 84,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "master",
-    "clone_url": "https://github.com/HyperDbg/awesome.git"
   },
   {
     "repository_full_name": "seapy/awesome",
@@ -5894,17 +5894,6 @@
     "archived": false,
     "default_branch": "master",
     "clone_url": "https://github.com/mrKetos/Awesome-List.git"
-  },
-  {
-    "repository_full_name": "mrzmyr/awesome-list",
-    "name": "awesome-list",
-    "owner": "mrzmyr",
-    "url": "https://github.com/mrzmyr/awesome-list",
-    "stars": 0,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "main",
-    "clone_url": "https://github.com/mrzmyr/awesome-list.git"
   },
   {
     "repository_full_name": "ms-5/awesome-list",
