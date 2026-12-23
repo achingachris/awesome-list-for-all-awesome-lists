@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **781 repositories total**
 - **100** named `awesome`
 - **681** named `awesome-list`
-- Last updated: **2026-12-22**
+- Last updated: **2026-12-23**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,9 +15,9 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 556,887 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 557,155 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,018 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,557 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,559 |
 | [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,367 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,745 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,710 |
@@ -40,12 +40,12 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [firasuke/awesome](https://github.com/firasuke/awesome) | firasuke | 266 |
 | [ScoopInstaller/Awesome](https://github.com/ScoopInstaller/Awesome) | ScoopInstaller | 253 |
 | [itenfay/Awesome](https://github.com/itenfay/Awesome) | itenfay | 250 |
-| [wangzzu/awesome](https://github.com/wangzzu/awesome) | wangzzu | 226 |
+| [wangzzu/awesome](https://github.com/wangzzu/awesome) | wangzzu | 225 |
 | [planetruby/awesome](https://github.com/planetruby/awesome) | planetruby | 210 |
 | [modrinth/awesome](https://github.com/modrinth/awesome) | modrinth | 202 |
 | [GB28181/Awesome](https://github.com/GB28181/Awesome) | GB28181 | 197 |
 | [Wscats/awesome](https://github.com/Wscats/awesome) | Wscats | 191 |
-| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 186 |
+| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 187 |
 | [TheHive-Project/awesome](https://github.com/TheHive-Project/awesome) | TheHive-Project | 186 |
 | [hdl/awesome](https://github.com/hdl/awesome) | hdl | 181 |
 | [janl/awesome](https://github.com/janl/awesome) | janl | 176 |
