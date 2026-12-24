@@ -15,12 +15,12 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 557,687 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 557,930 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,019 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,561 |
 | [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,371 |
-| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,747 |
-| [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,710 |
+| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,748 |
+| [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,709 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,754 |
 | [alpine-collective/awesome](https://github.com/alpine-collective/awesome) | alpine-collective | 1,100 |
 | [Rocketseat/awesome](https://github.com/Rocketseat/awesome) | Rocketseat | 1,087 |
