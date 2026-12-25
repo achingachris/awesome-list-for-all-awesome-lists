@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **781 repositories total**
 - **100** named `awesome`
 - **681** named `awesome-list`
-- Last updated: **2026-12-24**
+- Last updated: **2026-12-25**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,9 +15,9 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 557,930 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,019 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,561 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 558,221 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,020 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,562 |
 | [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,371 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,748 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,709 |
@@ -45,13 +45,13 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [modrinth/awesome](https://github.com/modrinth/awesome) | modrinth | 202 |
 | [GB28181/Awesome](https://github.com/GB28181/Awesome) | GB28181 | 197 |
 | [Wscats/awesome](https://github.com/Wscats/awesome) | Wscats | 191 |
-| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 188 |
+| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 189 |
 | [TheHive-Project/awesome](https://github.com/TheHive-Project/awesome) | TheHive-Project | 186 |
 | [hdl/awesome](https://github.com/hdl/awesome) | hdl | 181 |
 | [janl/awesome](https://github.com/janl/awesome) | janl | 176 |
 | [effector/awesome](https://github.com/effector/awesome) | effector | 174 |
 | [statamic/awesome](https://github.com/statamic/awesome) _(archived)_ | statamic | 169 |
-| [ecosyste-ms/awesome](https://github.com/ecosyste-ms/awesome) | ecosyste-ms | 153 |
+| [ecosyste-ms/awesome](https://github.com/ecosyste-ms/awesome) | ecosyste-ms | 154 |
 | [jtoy/awesome](https://github.com/jtoy/awesome) | jtoy | 150 |
 | [lencx/awesome](https://github.com/lencx/awesome) | lencx | 146 |
 | [osvaldokalvaitir/awesome](https://github.com/osvaldokalvaitir/awesome) | osvaldokalvaitir | 140 |
