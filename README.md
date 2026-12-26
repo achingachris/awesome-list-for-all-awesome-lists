@@ -15,10 +15,10 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 558,710 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 558,955 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,020 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,562 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,373 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,374 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,748 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,709 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,754 |
@@ -51,7 +51,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [janl/awesome](https://github.com/janl/awesome) | janl | 176 |
 | [effector/awesome](https://github.com/effector/awesome) | effector | 174 |
 | [statamic/awesome](https://github.com/statamic/awesome) _(archived)_ | statamic | 169 |
-| [ecosyste-ms/awesome](https://github.com/ecosyste-ms/awesome) | ecosyste-ms | 154 |
+| [ecosyste-ms/awesome](https://github.com/ecosyste-ms/awesome) | ecosyste-ms | 155 |
 | [jtoy/awesome](https://github.com/jtoy/awesome) | jtoy | 150 |
 | [lencx/awesome](https://github.com/lencx/awesome) | lencx | 146 |
 | [osvaldokalvaitir/awesome](https://github.com/osvaldokalvaitir/awesome) | osvaldokalvaitir | 140 |
@@ -63,7 +63,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [proudcloud/awesome](https://github.com/proudcloud/awesome) | proudcloud | 99 |
 | [tendermint/awesome](https://github.com/tendermint/awesome) | tendermint | 96 |
 | [bangumi-data/awesome](https://github.com/bangumi-data/awesome) | bangumi-data | 94 |
-| [webusb/awesome](https://github.com/webusb/awesome) | webusb | 92 |
+| [webusb/awesome](https://github.com/webusb/awesome) | webusb | 93 |
 | [shinokada/awesome](https://github.com/shinokada/awesome) | shinokada | 91 |
 | [erbanku/awesome](https://github.com/erbanku/awesome) | erbanku | 86 |
 | [HyperDbg/awesome](https://github.com/HyperDbg/awesome) | HyperDbg | 85 |
@@ -91,7 +91,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [devsapp/awesome](https://github.com/devsapp/awesome) | devsapp | 43 |
 | [tdy/awesome](https://github.com/tdy/awesome) | tdy | 42 |
 | [FIWARE/awesome](https://github.com/FIWARE/awesome) | FIWARE | 39 |
-| [chriskohlhoff/awesome](https://github.com/chriskohlhoff/awesome) | chriskohlhoff | 38 |
+| [chriskohlhoff/awesome](https://github.com/chriskohlhoff/awesome) | chriskohlhoff | 37 |
 | [thepushkarp/awesome](https://github.com/thepushkarp/awesome) | thepushkarp | 37 |
 | [wasabeef/awesome](https://github.com/wasabeef/awesome) | wasabeef | 37 |
 | [andyjud/awesome](https://github.com/andyjud/awesome) | andyjud | 36 |
