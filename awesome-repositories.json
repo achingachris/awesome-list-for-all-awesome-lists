@@ -4,7 +4,7 @@
     "name": "awesome",
     "owner": "sindresorhus",
     "url": "https://github.com/sindresorhus/awesome",
-    "stars": 558449,
+    "stars": 558710,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -37,7 +37,7 @@
     "name": "awesome-list",
     "owner": "0xor0ne",
     "url": "https://github.com/0xor0ne/awesome-list",
-    "stars": 4372,
+    "stars": 4373,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -825,6 +825,17 @@
     "clone_url": "https://github.com/tdy/awesome.git"
   },
   {
+    "repository_full_name": "FIWARE/awesome",
+    "name": "awesome",
+    "owner": "FIWARE",
+    "url": "https://github.com/FIWARE/awesome",
+    "stars": 39,
+    "visibility": "public",
+    "archived": false,
+    "default_branch": "master",
+    "clone_url": "https://github.com/FIWARE/awesome.git"
+  },
+  {
     "repository_full_name": "chriskohlhoff/awesome",
     "name": "awesome",
     "owner": "chriskohlhoff",
@@ -834,17 +845,6 @@
     "archived": false,
     "default_branch": "master",
     "clone_url": "https://github.com/chriskohlhoff/awesome.git"
-  },
-  {
-    "repository_full_name": "FIWARE/awesome",
-    "name": "awesome",
-    "owner": "FIWARE",
-    "url": "https://github.com/FIWARE/awesome",
-    "stars": 38,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "master",
-    "clone_url": "https://github.com/FIWARE/awesome.git"
   },
   {
     "repository_full_name": "thepushkarp/awesome",
