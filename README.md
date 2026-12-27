@@ -15,10 +15,10 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 559,224 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 559,468 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,021 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,563 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,374 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,564 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,375 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,748 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,709 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,754 |
