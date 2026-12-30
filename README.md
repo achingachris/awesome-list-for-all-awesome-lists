@@ -4,9 +4,9 @@ An automatically updated directory of GitHub repositories whose names are exactl
 
 ## Summary
 
-- **781 repositories total**
+- **780 repositories total**
 - **100** named `awesome`
-- **681** named `awesome-list`
+- **680** named `awesome-list`
 - Last updated: **2026-12-30**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
@@ -15,16 +15,16 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 561,095 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 561,391 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,024 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,564 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,379 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,380 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,749 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,709 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,755 |
 | [alpine-collective/awesome](https://github.com/alpine-collective/awesome) | alpine-collective | 1,100 |
 | [Rocketseat/awesome](https://github.com/Rocketseat/awesome) | Rocketseat | 1,087 |
-| [YOURLS/awesome](https://github.com/YOURLS/awesome) | YOURLS | 1,061 |
+| [YOURLS/awesome](https://github.com/YOURLS/awesome) | YOURLS | 1,062 |
 | [shenwei356/awesome](https://github.com/shenwei356/awesome) | shenwei356 | 776 |
 | [craftcms/awesome](https://github.com/craftcms/awesome) | craftcms | 547 |
 | [ityouknow/awesome-list](https://github.com/ityouknow/awesome-list) | ityouknow | 538 |
@@ -420,7 +420,6 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [iqiancheng/Awesome-list](https://github.com/iqiancheng/Awesome-list) | iqiancheng | 0 |
 | [islamyassein/awesome-list](https://github.com/islamyassein/awesome-list) | islamyassein | 0 |
 | [Issah721/awesome-list](https://github.com/Issah721/awesome-list) | Issah721 | 0 |
-| [itjinkui/awesome-list](https://github.com/itjinkui/awesome-list) | itjinkui | 0 |
 | [itspill/awesome-list](https://github.com/itspill/awesome-list) | itspill | 0 |
 | [IvanSantos1/awesome-list](https://github.com/IvanSantos1/awesome-list) | IvanSantos1 | 0 |
 | [ivwitxsc/awesome-list](https://github.com/ivwitxsc/awesome-list) | ivwitxsc | 0 |
