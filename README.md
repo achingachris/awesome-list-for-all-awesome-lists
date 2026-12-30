@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **781 repositories total**
 - **100** named `awesome`
 - **681** named `awesome-list`
-- Last updated: **2026-12-29**
+- Last updated: **2026-12-30**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,10 +15,10 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 560,784 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 561,095 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,024 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,564 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,378 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,379 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,749 |
 | [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,709 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,755 |
@@ -45,7 +45,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [modrinth/awesome](https://github.com/modrinth/awesome) | modrinth | 203 |
 | [GB28181/Awesome](https://github.com/GB28181/Awesome) | GB28181 | 197 |
 | [Wscats/awesome](https://github.com/Wscats/awesome) | Wscats | 191 |
-| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 189 |
+| [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 190 |
 | [TheHive-Project/awesome](https://github.com/TheHive-Project/awesome) | TheHive-Project | 186 |
 | [hdl/awesome](https://github.com/hdl/awesome) | hdl | 181 |
 | [janl/awesome](https://github.com/janl/awesome) | janl | 176 |
