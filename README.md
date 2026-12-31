@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **780 repositories total**
 - **100** named `awesome`
 - **680** named `awesome-list`
-- Last updated: **2026-12-30**
+- Last updated: **2026-12-31**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,12 +15,12 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 561,391 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,024 |
-| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,564 |
-| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,380 |
-| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,749 |
-| [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,709 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 561,738 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,025 |
+| [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,565 |
+| [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,382 |
+| [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,750 |
+| [rollup/awesome](https://github.com/rollup/awesome) | rollup | 2,708 |
 | [vuetifyjs/awesome](https://github.com/vuetifyjs/awesome) | vuetifyjs | 1,755 |
 | [alpine-collective/awesome](https://github.com/alpine-collective/awesome) | alpine-collective | 1,100 |
 | [Rocketseat/awesome](https://github.com/Rocketseat/awesome) | Rocketseat | 1,087 |
