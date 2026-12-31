@@ -15,7 +15,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 561,738 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 561,932 |
 | [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,025 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,565 |
 | [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,382 |
@@ -47,7 +47,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [Wscats/awesome](https://github.com/Wscats/awesome) | Wscats | 191 |
 | [Am0rphous/Awesome](https://github.com/Am0rphous/Awesome) | Am0rphous | 190 |
 | [TheHive-Project/awesome](https://github.com/TheHive-Project/awesome) | TheHive-Project | 186 |
-| [hdl/awesome](https://github.com/hdl/awesome) | hdl | 181 |
+| [hdl/awesome](https://github.com/hdl/awesome) | hdl | 182 |
 | [janl/awesome](https://github.com/janl/awesome) | janl | 176 |
 | [effector/awesome](https://github.com/effector/awesome) | effector | 174 |
 | [statamic/awesome](https://github.com/statamic/awesome) _(archived)_ | statamic | 169 |
