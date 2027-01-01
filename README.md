@@ -7,7 +7,7 @@ An automatically updated directory of GitHub repositories whose names are exactl
 - **780 repositories total**
 - **100** named `awesome`
 - **680** named `awesome-list`
-- Last updated: **2026-12-31**
+- Last updated: **2027-01-01**
 
 The machine-readable dataset is available in [`awesome-repositories.json`](./awesome-repositories.json).
 
@@ -15,8 +15,8 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 
 | Repository | Owner | Stars |
 | --- | --- | ---: |
-| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 561,932 |
-| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,025 |
+| [sindresorhus/awesome](https://github.com/sindresorhus/awesome) | sindresorhus | 562,228 |
+| [awesomeWM/awesome](https://github.com/awesomeWM/awesome) | awesomeWM | 7,024 |
 | [nuxt/awesome](https://github.com/nuxt/awesome) | nuxt | 5,565 |
 | [0xor0ne/awesome-list](https://github.com/0xor0ne/awesome-list) | 0xor0ne | 4,382 |
 | [chartjs/awesome](https://github.com/chartjs/awesome) | chartjs | 2,750 |
@@ -33,7 +33,7 @@ The machine-readable dataset is available in [`awesome-repositories.json`](./awe
 | [better-auth/awesome](https://github.com/better-auth/awesome) | better-auth | 400 |
 | [TommyZihao/Awesome](https://github.com/TommyZihao/Awesome) | TommyZihao | 373 |
 | [icopy-site/awesome](https://github.com/icopy-site/awesome) | icopy-site | 351 |
-| [mdx-js/awesome](https://github.com/mdx-js/awesome) | mdx-js | 339 |
+| [mdx-js/awesome](https://github.com/mdx-js/awesome) | mdx-js | 340 |
 | [component-driven/awesome-list](https://github.com/component-driven/awesome-list) | component-driven | 336 |
 | [Level/awesome](https://github.com/Level/awesome) | Level | 315 |
 | [ziyi2/awesome](https://github.com/ziyi2/awesome) | ziyi2 | 288 |
