@@ -4,7 +4,7 @@
     "name": "awesome",
     "owner": "sindresorhus",
     "url": "https://github.com/sindresorhus/awesome",
-    "stars": 562537,
+    "stars": 562874,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -37,7 +37,7 @@
     "name": "awesome-list",
     "owner": "0xor0ne",
     "url": "https://github.com/0xor0ne/awesome-list",
-    "stars": 4383,
+    "stars": 4384,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
@@ -319,6 +319,17 @@
     "clone_url": "https://github.com/GB28181/Awesome.git"
   },
   {
+    "repository_full_name": "Am0rphous/Awesome",
+    "name": "Awesome",
+    "owner": "Am0rphous",
+    "url": "https://github.com/Am0rphous/Awesome",
+    "stars": 191,
+    "visibility": "public",
+    "archived": false,
+    "default_branch": "master",
+    "clone_url": "https://github.com/Am0rphous/Awesome.git"
+  },
+  {
     "repository_full_name": "Wscats/awesome",
     "name": "awesome",
     "owner": "Wscats",
@@ -328,17 +339,6 @@
     "archived": false,
     "default_branch": "master",
     "clone_url": "https://github.com/Wscats/awesome.git"
-  },
-  {
-    "repository_full_name": "Am0rphous/Awesome",
-    "name": "Awesome",
-    "owner": "Am0rphous",
-    "url": "https://github.com/Am0rphous/Awesome",
-    "stars": 190,
-    "visibility": "public",
-    "archived": false,
-    "default_branch": "master",
-    "clone_url": "https://github.com/Am0rphous/Awesome.git"
   },
   {
     "repository_full_name": "TheHive-Project/awesome",
@@ -455,7 +455,7 @@
     "name": "awesome",
     "owner": "fal-ai",
     "url": "https://github.com/fal-ai/awesome",
-    "stars": 131,
+    "stars": 132,
     "visibility": "public",
     "archived": false,
     "default_branch": "main",
